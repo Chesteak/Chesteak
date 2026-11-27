@@ -31,12 +31,6 @@ A Python and FastAPI application that identifies and masks personal information 
 
 `Python` `FastAPI` `NLP` `Data Privacy`
 
-### [Cybersecurity Lab](https://github.com/Chesteak/Siber_Lab_Odevi)
-
-An academic lab exploring encryption concepts and their effects on image data.
-
-`Python` `Cryptography` `Security Lab`
-
 ### ScamShield TR
 
 A collaborative project focused on AI-assisted detection of Turkish scam, spam, and phishing content. I have worked on BERTurk-based text classification and Turkish SMS data preparation. The team repository is private.
